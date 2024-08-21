@@ -38,6 +38,7 @@ dependencies:
   build_runner:
   dio:
   webview_flutter:
+  encrypt:
 
 
   # The following adds the Cupertino Icons font to your application.

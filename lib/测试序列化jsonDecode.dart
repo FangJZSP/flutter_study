@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-/// decode String 变 map
+/// decode -> String 变 map
 void main() {
   const jsonString =
       '{"text": "foo", "value": 1, "status": false, "extra": null}';

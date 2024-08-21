@@ -16,7 +16,7 @@ class CustomModel {
   Map<String, dynamic> toJsonMap() => {'text': text, 'value': value};
 }
 
-// encode map 变 String
+/// Encode -> map 变 String
 void main() {
   const Map data = {'text': 'foo', 'value': 2, 'status': false, 'extra': null};
   final String jsonString = jsonEncode(data);

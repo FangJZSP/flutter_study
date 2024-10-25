@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter_study/safeAnimation/safe_animation.dart';
 
 void main() {
   runApp(const MyApp());
@@ -59,10 +60,18 @@ class MyHomePage extends StatefulWidget {
   State<MyHomePage> createState() => _MyHomePageState();
 }
 
-class _MyHomePageState extends State<MyHomePage> {
+class _MyHomePageState extends State<MyHomePage> with TickerProviderStateMixin {
   int _counter1 = 0;
   int _counter2 = 0;
   int _counter3 = 0;
+
+  AnimationController? controller;
+
+  @override
+  void initState() {
+    super.initState();
+    controller = AnimationController(vsync: this);
+  }
 
   void _incrementCounter() {
     _counter1++;
@@ -77,6 +86,12 @@ class _MyHomePageState extends State<MyHomePage> {
     Future.delayed(const Duration(seconds: 3), () {
       _counter3++;
       setState(() {});
+    });
+    controller?.dispose();
+    Future.delayed(const Duration(seconds: 1), () {
+      SafeAnimationController.safeAction(
+        action: controller?.forward,
+      );
     });
   }
 

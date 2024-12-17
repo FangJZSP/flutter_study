@@ -4,7 +4,7 @@ void main() async {
   int result2 = 0;
 
   Future<int> fetchData1() async {
-    await Future.delayed(Duration(seconds: 2));
+    await Future.delayed(Duration(seconds: 4));
     print("fetchData1 完成");
     return 100;
   }

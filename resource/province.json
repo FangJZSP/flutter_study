@@ -1,0 +1,56 @@
+[
+  {
+    "label": "省份1",
+    "children": [
+      {
+        "label": "城市1",
+        "children": [
+          {
+            "label": "区1"
+          },
+          {
+            "label": "区2"
+          }
+        ]
+      },
+      {
+        "label": "城市2",
+        "children": [
+          {
+            "label": "区3"
+          },
+          {
+            "label": "区4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "省份2",
+    "children": [
+      {
+        "label": "城市3",
+        "children": [
+          {
+            "label": "区5"
+          },
+          {
+            "label": "区6"
+          }
+        ]
+      },
+      {
+        "label": "城市4",
+        "children": [
+          {
+            "label": "区7"
+          },
+          {
+            "label": "区8"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -45,6 +45,15 @@ dependencies:
   screen_brightness_platform_interface:
   card_swiper:
   scrollview_observer:
+  tuple:
+  video_player:
+  waterfall_flow:
+  loading_more_list:
+  easy_refresh:
+  visibility_detector:
+  flutter_sticky_header:
+  carousel_slider:
+  extended_list:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.

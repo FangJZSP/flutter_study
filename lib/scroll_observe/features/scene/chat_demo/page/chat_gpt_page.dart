@@ -164,8 +164,8 @@ class _ChatGPTPageState extends State<ChatGPTPage> {
       child: resultWidget,
     );
     resultWidget = Align(
-      child: resultWidget,
       alignment: Alignment.topCenter,
+      child: resultWidget,
     );
     return resultWidget;
   }

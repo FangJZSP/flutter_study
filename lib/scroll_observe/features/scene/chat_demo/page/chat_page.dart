@@ -312,8 +312,8 @@ class _ChatPageState extends State<ChatPage> with WidgetsBindingObserver {
           child: resultWidget,
         );
         resultWidget = Align(
-          child: resultWidget,
           alignment: Alignment.topCenter,
+          child: resultWidget,
         );
         return resultWidget;
       },

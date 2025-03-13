@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+final testNotifierController = TestNotifierController();
+
 /// 控制器
 class TestNotifierController extends ChangeNotifier {
   String _value = '0';
@@ -45,22 +47,26 @@ class _TestNotifierWidgetState extends State<TestNotifierWidget> {
   }
 }
 
-class TestNotifierPage extends StatelessWidget {
+class TestNotifierPage extends StatefulWidget {
   const TestNotifierPage({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    final controller = TestNotifierController();
-    var count = 0;
+  State<TestNotifierPage> createState() => _TestNotifierPageState();
+}
 
+class _TestNotifierPageState extends State<TestNotifierPage> {
+  int count = 0;
+
+  @override
+  Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('ChangeNotifier使用演示')),
+      appBar: AppBar(title: const Text('ChangeNotifier使用')),
       body: Center(
-        child: TestNotifierWidget(controller: controller),
+        child: TestNotifierWidget(controller: testNotifierController),
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          controller.value = '数值变化：${(++count).toString()}';
+          testNotifierController.value = '数值变化：${(++count).toString()}';
         },
         child: const Icon(Icons.add),
       ),

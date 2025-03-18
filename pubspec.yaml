@@ -54,6 +54,12 @@ dependencies:
   flutter_sticky_header:
   carousel_slider:
   extended_list:
+  permission_handler: ^10.0.0
+  path_provider: ^2.0.0
+  path: ^1.8.0
+  image_picker: ^0.8.0
+  http:
+  crypto:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.

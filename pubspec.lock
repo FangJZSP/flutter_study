@@ -632,6 +632,14 @@ packages:
       url: "https://pub.flutter-io.cn"
     source: hosted
     version: "1.0.5"
+  ns_danmaku:
+    dependency: "direct main"
+    description:
+      name: ns_danmaku
+      sha256: fd787b5bb83128431318e7209db62230e8e4b7408e8063c460f3783606154eac
+      url: "https://pub.flutter-io.cn"
+    source: hosted
+    version: "0.0.1"
   package_config:
     dependency: transitive
     description:

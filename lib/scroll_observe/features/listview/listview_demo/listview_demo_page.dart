@@ -64,7 +64,7 @@ class _ListViewDemoPageState extends State<ListViewDemoPage> {
       body: ListViewObserver(
         child: _buildListView(),
         autoTriggerObserveTypes: const [
-          ObserverAutoTriggerObserveType.scrollEnd,
+          ObserverAutoTriggerObserveType.scrollUpdate,
         ],
         triggerOnObserveType: ObserverTriggerOnObserveType.directly,
         controller: observerController,

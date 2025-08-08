@@ -1,0 +1,19 @@
+import 'package:get/get.dart';
+import '../../route/routers.dart';
+import '../../tools/router_helper.dart';
+import 'second_state.dart';
+
+class SecondLogic extends GetxController {
+  final SecondState state = SecondState();
+
+  @override
+  void onInit() {
+    super.onInit();
+    // state.a = Get.arguments;
+    // state.a = RouterHelper.nodeRouteList
+    //     .firstWhereOrNull((element) =>
+    //         (element is PageNodeRoute) && (element.current == Routers.second))
+    //     ?.args;
+    state.a = RouterHelper.getMatchArg<SecondPageArgs>(Routers.second)?.a;
+  }
+}

@@ -60,8 +60,6 @@ class _MediaQueryDemoState extends State<MediaQueryDemo> {
             children: [
               _buildSection('屏幕尺寸相关', [
                 _buildProperty('size', '${mediaQuery.size}'),
-                _buildProperty('width', '${mediaQuery.size.width}'),
-                _buildProperty('height', '${mediaQuery.size.height}'),
                 _buildProperty(
                     'devicePixelRatio', '${mediaQuery.devicePixelRatio}'),
                 // 设备显示区域的内边距，表示安全区域，如刘海屏、圆角等占用的空间
@@ -87,10 +85,13 @@ class _MediaQueryDemoState extends State<MediaQueryDemo> {
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Text(
-                              '键盘状态: ${isKeyboardVisible ? "可见" : "隐藏"}',
-                              style:
-                                  const TextStyle(fontWeight: FontWeight.bold),
+                            SizedBox(
+                              height: 25,
+                              child: Text(
+                                '键盘状态: ${isKeyboardVisible ? "可见" : "隐藏"}',
+                                style: const TextStyle(
+                                    fontWeight: FontWeight.bold),
+                              ),
                             ),
                             if (isKeyboardVisible)
                               GestureDetector(
@@ -101,7 +102,6 @@ class _MediaQueryDemoState extends State<MediaQueryDemo> {
                               )
                           ],
                         ),
-                        const SizedBox(height: 8),
                         const SizedBox(height: 8),
                         Text(
                             '可见高度 (size.height - viewInsets.bottom): ${(mediaQuery.size.height - mediaQuery.viewInsets.bottom).toStringAsFixed(1)}'),
@@ -190,7 +190,7 @@ class _MediaQueryDemoState extends State<MediaQueryDemo> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(
-            width: 150,
+            width: 160,
             child: Text(
               name,
               style: const TextStyle(fontWeight: FontWeight.bold),
